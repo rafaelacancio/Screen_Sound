@@ -1,0 +1,15 @@
+/home/rafaela/Secretária/ProjetoMusical/bin/Debug/net8.0/ProjetoMusical
+/home/rafaela/Secretária/ProjetoMusical/bin/Debug/net8.0/ProjetoMusical.deps.json
+/home/rafaela/Secretária/ProjetoMusical/bin/Debug/net8.0/ProjetoMusical.runtimeconfig.json
+/home/rafaela/Secretária/ProjetoMusical/bin/Debug/net8.0/ProjetoMusical.dll
+/home/rafaela/Secretária/ProjetoMusical/bin/Debug/net8.0/ProjetoMusical.pdb
+/home/rafaela/Secretária/ProjetoMusical/obj/Debug/net8.0/ProjetoMusical.GeneratedMSBuildEditorConfig.editorconfig
+/home/rafaela/Secretária/ProjetoMusical/obj/Debug/net8.0/ProjetoMusical.AssemblyInfoInputs.cache
+/home/rafaela/Secretária/ProjetoMusical/obj/Debug/net8.0/ProjetoMusical.AssemblyInfo.cs
+/home/rafaela/Secretária/ProjetoMusical/obj/Debug/net8.0/ProjetoMusical.csproj.CoreCompileInputs.cache
+/home/rafaela/Secretária/ProjetoMusical/obj/Debug/net8.0/ProjetoMusical.sourcelink.json
+/home/rafaela/Secretária/ProjetoMusical/obj/Debug/net8.0/ProjetoMusical.dll
+/home/rafaela/Secretária/ProjetoMusical/obj/Debug/net8.0/refint/ProjetoMusical.dll
+/home/rafaela/Secretária/ProjetoMusical/obj/Debug/net8.0/ProjetoMusical.pdb
+/home/rafaela/Secretária/ProjetoMusical/obj/Debug/net8.0/ProjetoMusical.genruntimeconfig.cache
+/home/rafaela/Secretária/ProjetoMusical/obj/Debug/net8.0/ref/ProjetoMusical.dll
